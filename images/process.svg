@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="502" viewBox="0 0 1200 502">
+<rect width="1200" height="502" rx="21" fill="#202f41"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="40" y="51" fill="#ffb23d" font-size="17" font-weight="bold" letter-spacing="3">EXTERN   /   AMAZON PEOPLE ANALYTICS</text>
+<text x="38" y="105" fill="#ffffff" font-size="39" font-weight="bold">From employee feedback to a pilot proposal</text>
+<g transform="translate(38,141)">
+<rect width="362" height="154" fill="#f7f9fb" rx="12"/>
+<rect x="18" y="22" width="45" height="34" rx="6" fill="#233549"/>
+<text x="40" y="46" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffb23d">01</text>
+<text x="76" y="47" font-size="22" font-weight="bold" fill="#1d2b3b">Map the work</text>
+<text x="19" y="94" fill="#27384c" font-size="19">Trace handoffs and identify<tspan x="19" dy="28">the Learning Ambassador’s role.</tspan></text></g><g transform="translate(419,141)">
+<rect width="362" height="154" fill="#f7f9fb" rx="12"/>
+<rect x="18" y="22" width="45" height="34" rx="6" fill="#233549"/>
+<text x="40" y="46" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffb23d">02</text>
+<text x="76" y="47" font-size="22" font-weight="bold" fill="#1d2b3b">Collect feedback</text>
+<text x="19" y="94" fill="#27384c" font-size="19">Gather 124 Glassdoor reviews<tspan x="19" dy="28">and 8 worker videos.</tspan></text></g><g transform="translate(800,141)">
+<rect width="362" height="154" fill="#f7f9fb" rx="12"/>
+<rect x="18" y="22" width="45" height="34" rx="6" fill="#233549"/>
+<text x="40" y="46" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffb23d">03</text>
+<text x="76" y="47" font-size="22" font-weight="bold" fill="#1d2b3b">Clean and score</text>
+<text x="19" y="94" fill="#27384c" font-size="19">Remove duplicates and score<tspan x="19" dy="28">sentiment with TextBlob.</tspan></text></g><g transform="translate(38,315)">
+<rect width="362" height="154" fill="#f7f9fb" rx="12"/>
+<rect x="18" y="22" width="45" height="34" rx="6" fill="#233549"/>
+<text x="40" y="46" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffb23d">04</text>
+<text x="76" y="47" font-size="22" font-weight="bold" fill="#1d2b3b">Identify themes</text>
+<text x="19" y="94" fill="#27384c" font-size="19">Tag 603 text segments and<tspan x="19" dy="28">investigate workload concerns.</tspan></text></g><g transform="translate(419,315)">
+<rect width="362" height="154" fill="#f7f9fb" rx="12"/>
+<rect x="18" y="22" width="45" height="34" rx="6" fill="#233549"/>
+<text x="40" y="46" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffb23d">05</text>
+<text x="76" y="47" font-size="22" font-weight="bold" fill="#1d2b3b">Choose a group</text>
+<text x="19" y="94" fill="#27384c" font-size="19">Rank five groups by impact,<tspan x="19" dy="28">severity and sample size.</tspan></text></g><g transform="translate(800,315)">
+<rect width="362" height="154" fill="#ffdfaa" rx="12"/>
+<rect x="18" y="22" width="45" height="34" rx="6" fill="#233549"/>
+<text x="40" y="46" text-anchor="middle" font-size="19" font-weight="bold" fill="#ffb23d">06</text>
+<text x="76" y="47" font-size="22" font-weight="bold" fill="#1d2b3b">Design the pilot</text>
+<text x="19" y="94" fill="#27384c" font-size="19">Test staggered breaks and<tspan x="19" dy="28">track rest and output.</tspan></text></g></g></svg>
